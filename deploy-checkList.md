@@ -42,9 +42,10 @@
 
 - [ ] Ensure the above activities load on profile
 
-##### View Only Pages
+##### Other Pages
 
 - [ ] Results
 - [ ] Landing page (Home + Grants + Bounties Funder + Bounties Contibutor _
 - [ ] Mission + About + How It works 
 - [ ] Onboarding
+- [ ] Avatar Builder
