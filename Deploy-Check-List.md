@@ -24,7 +24,9 @@
 
 ##### Bounty
 
-- [ ] Create Bounty
+- [ ] Create Bounty (Fee + Featured Bounty)
+- [ ] Increase funding
+- [ ] Check bounty type + Extend Expiration
 - [ ] Start work
 - [ ] Stop work
 - [ ] Submit work
